@@ -54,9 +54,5 @@ where flag can be
 |`PackageHunter.ACTIVITIES`|Activities 
 |`PackageHunter.PROVIDERS`|Providers 
 
-To just get all of the installed applications
-
-```java
-ArrayList<PkgInfo> pkgInfoArrayList = packageHunter.getInstalledPackages();
-```
+Checkout the sample app for demo.
 
