@@ -43,18 +43,19 @@ If you would instead like to search for a package which has a certain feature in
 ArrayList<PkgInfo> pkgInfoArrayList = packageHunter.searchInList(query, flag);
 ```
 where flag can be 
-|Flag|Search for|
+|Flag|Search in feature|
 |---|---|
 |`PackageHunter.APPLICATIONS`|Application Name
-|`PackageHunter.APPLICATIONS`|Application Name
-|`PackageHunter.APPLICATIONS`|Application Name
-|`PackageHunter.APPLICATIONS`|Application Name
+|`PackageHunter.PACKAGES`|Package Name
+|`PackageHunter.PERMISSIONS`|Permissions
+|`PackageHunter.SERVICES`|Services
+|`PackageHunter.RECEIVERS`|Receivers
+|`PackageHunter.ACTIVITIES`|Activities
+|`PackageHunter.PROVIDERS`|Providers
 
-  +   `//Search for packages for AppName` 
-  + PackageHunter.PACKAGES
-  + PackageHunter.PERMISSIONS
-  + PackageHunter.SERVICES
-  + PackageHunter.RECEIVERS
-  + PackageHunter.ACTIVITIES
-  + PackageHunter.PROVIDERS
+To just get all of the installed applications
+
+```java
+ArrayList<PkgInfo> pkgInfoArrayList = packageHunter.getInstalledPackages();
+```
 
