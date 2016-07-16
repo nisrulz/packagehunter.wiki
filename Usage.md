@@ -1,3 +1,4 @@
+### Usage
 Create an instance of `PackageHunter`
 ```java
 PackageHunter packageHunter = new PackageHunter(context);
@@ -7,6 +8,9 @@ Next call an available function on the ***packageHunter*** instance such as
 String appName= packageHunter.getAppNameForPkg(packageName);
 ```
 
+## To get information from 
+
+### Specific Package
 To get information for a specific `packageName` , you have the following methods available to you
 
 |Value|functionName|returns
@@ -24,6 +28,7 @@ To get information for a specific `packageName` , you have the following methods
 |All Activities|`getActivitiesForPkg(packageName)`|String[]
 
 
+### All Packages in Device
 If you want to get the info about whole list of installed applications
 
 ```java
@@ -37,6 +42,7 @@ which will provide you a list of `PkgInfo` objects each having
  1. First install time
  1. Last install time
 
+### Search for a Package
 If you would instead like to search for a package which has a certain feature in all installed packages, you would have to call the below function with a flag.
 
 ```java
